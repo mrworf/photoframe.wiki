@@ -1,3 +1,4 @@
 # Custom builds
-* [MrWorf's frame](https://mrworf.github.io/photoframe/2018/02/26/building-a-digital-photoframe)
+* [MrWorf's 24" frame](https://mrworf.github.io/photoframe/2018/02/26/building-a-digital-photoframe)
 * [kaigoth's frame](https://kaigoth.github.io/photoframe.html)
+* [MrWorf's 7" frame](https://photos.app.goo.gl/sot7Hq1CQcBuLAKa9)
