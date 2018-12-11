@@ -2,3 +2,4 @@
 * [MrWorf's 24" frame](https://mrworf.github.io/photoframe/2018/02/26/building-a-digital-photoframe)
 * [kaigoth's frame](https://kaigoth.github.io/photoframe.html)
 * [MrWorf's 7" frame](https://photos.app.goo.gl/sot7Hq1CQcBuLAKa9)
+* [Snilles DPF 2.0](https://github.com/mrworf/photoframe/wiki/Snilles-Digital-Photo-Frame-2.0)
