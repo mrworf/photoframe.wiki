@@ -1,0 +1,32 @@
+## AKA "it doesn't work, how do I fix it?"
+
+### Photoframe gives me an error about Photos Library API not being enabled
+
+This is usually caused by using an authorization which hasn't had the Photos Library API enabled. If you logon to your [Google Developer Console](https://console.developers.google.com/apis/dashboard) and select your project (probably `Photoframe`) in the top-left corner, you then proceed to `ENABLE APIS AND SERVICES` and locate Photos Library API and enable it. You may get some hints from the [How to create an authorization file](https://github.com/mrworf/photoframe/wiki/How-to-create-an-authorization-file) wiki page.
+
+_*Please note that it can take anywhere from 5 to 10 minutes for the change to take effect, so please be patient*_
+
+### Photoframe isn't working with my setup
+
+Please take a moment to make sure that your setup works at all. Maybe something went wrong somewhere. Easiest way to confirm that your Raspberry Pi works is to install [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) and make sure it boots up properly.
+
+### Which Raspberries work with this?
+
+Any hardware from Rasberry Pi Zero up to Raspberry Pi 3+ should work fine. 
+
+### Which displays works?
+
+- Any screen using the HDMI connector will work
+- Select small TFT screens using the driver upload feature (currently waveman 3.5" and 7" have been tested)
+
+### Why don't you animate the transitions?
+
+Since no hardware acceleration is used, there isn't enough power to do so.
+
+### Why don't you use hardware acceleration?
+
+It makes this much more complicated, but it's all open-source, so if you feel up for it, I'd happily accept pull requests which enables this. Just remember, non-HDMI displays will STILL not have enough grunt for animation due to how they work.
+
+### I want my display in portrait
+
+Edit the `/boot/config.txt` and add `display_rotate=3` or `display_rotate=1`
