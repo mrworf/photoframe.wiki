@@ -30,3 +30,11 @@ It makes this much more complicated, but it's all open-source, so if you feel up
 ### I want my display in portrait
 
 Edit the `/boot/config.txt` and add `display_rotate=3` or `display_rotate=1`
+
+### I'm getting SSLError when starting the software
+
+You need to install rng-tools to make sure you have enough entropy for the random data needed during SSL handshake. This typically happens immediately after boot. Installing this package will use the hardware random generator to quickly produce enough data for this to be a non-issue. 
+
+If you're using raspbian, install it like so `sudo apt-get install rng-tools` 
+
+The official release of photoframe comes with this preinstalled.
