@@ -38,3 +38,7 @@ You need to install rng-tools to make sure you have enough entropy for the rando
 If you're using raspbian, install it like so `sudo apt-get install rng-tools` 
 
 The official release of photoframe comes with this preinstalled.
+
+### Google says "This app isn't verified"
+
+That's normal, this is because you're running your own frame and using your own authorization. It just means that Google hasn't checked that they like your frame. To continue, please click `Advanced` and then `Go to sensenet.nu (unsafe)` to proceed with authorizing the frame.
