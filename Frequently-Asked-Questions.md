@@ -46,3 +46,21 @@ That's normal, this is because you're running your own frame and using your own 
 ### I keep getting an error about /details/version not working or something
 
 [See here for more details](https://github.com/mrworf/photoframe/wiki/I-keep-getting-an-error-about--details-version)
+
+### I have a display whose resolution isn't shown
+
+This can happen when you use a display such as [ETEPON 7" Display 1024 x 600](https://www.amazon.com/dp/B07HMW3C7P). The 1024x600 will not not show up as an option. But this can be solved by manually editing the `config.txt` file.
+
+1. Open the config.txt file from the SD card on your computer
+2. Remove any hdmi_mode line
+3. Add the following to the file:
+```
+hdmi_cvt=1024 600 60
+hdmi_group=2
+hdmi_mode=87
+```
+4. Save file and reinsert SD card in RPi
+
+Obviously, `1024 600` part should be adapted to whatever resolution your display needs.
+
+More details about the hdmi_cvt option can be found [here](https://www.raspberrypi.org/documentation/configuration/config-txt/video.md)
