@@ -29,7 +29,9 @@ It makes this much more complicated, but it's all open-source, so if you feel up
 
 ### I want my display in portrait
 
-Edit the `/boot/config.txt` and add `display_rotate=3` or `display_rotate=1`
+Use the Web interface to change rotation
+
+Old: Edit the `/boot/config.txt` and add `display_rotate=3` or `display_rotate=1`
 
 ### I'm getting SSLError when starting the software
 
@@ -64,3 +66,11 @@ hdmi_mode=87
 Obviously, `1024 600` part should be adapted to whatever resolution your display needs.
 
 More details about the hdmi_cvt option can be found [here](https://www.raspberrypi.org/documentation/configuration/config-txt/video.md)
+
+### It just won't authorize
+
+Make sure you're not using any AdBlock:er or privacy blocker which is too aggressive. It's been known to interfere with OAuth2 and make it impossible to authorize the photoframe.
+
+Some antivirus software also install firewalls which mess with your web traffic.
+
+Most of the cases have been resolved by temporarily using another web browser or suspending the extensions which interfere. 
