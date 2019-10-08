@@ -1,3 +1,4 @@
+![Frames](https://lh3.googleusercontent.com/GWK5Mvb8CPCh7AisMPaNivP7W8pSt8ttwDijgkr-iKumbURusxX-uJmdUck15o9roUzOpevkcn3PcTnXj-gP0NBWhWSIaCZqf0374EBaEZdlZFDxAMA-KRMMkEq8D-c4uY9wNRyt8q4=w1921-h881-no)
 After the success of making photo frames for my own family (we have four frames in the house). I decided to give away one frame to each of my parents as well. Then I created two "photo albums" that I shared with my siblings on both sides of my family tree. I have two siblings on both sides. So, now my parents always gets fun updates in their frames from their children's life all the time. It's so simple just to add a fun snapshot. :)
 
 The build:
