@@ -5,3 +5,5 @@ The build:
 I bought the "bare bone" screens from [Bangood](https://www.banggood.com/10_1-inch-2K-Resolution-2560x16001610-Independent-Display-Monitor-TFT-Screen-For-Raspberry-Pi-p-1306055.html?rmmds=search&cur_warehouse=UK). It's a 10" 2K resolution they say, but I only use it in 1920x1080. I had the idea to use a Raspberry Pi Zero W, but for some reason I never got the picture to show, don't know why. So, I ended up on two Raspberry Pi 3 B+:es instead.
 
 Link to build pictures: https://photos.app.goo.gl/sEZogaZYty4fxGKG8
+
+PS: Yes, I kept the plastic cover on during the build and till the frames where delivered. :)
