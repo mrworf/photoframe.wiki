@@ -1,5 +1,6 @@
 # Help
 * [Frequently Asked Questions](https://github.com/mrworf/photoframe/wiki/Frequently-Asked-Questions)
+* [Undocumented features](https://github.com/mrworf/photoframe/wiki/Undocumented-features)
 
 # Custom builds
 * [MrWorf's 24" frame](https://mrworf.github.io/photoframe/2018/02/26/building-a-digital-photoframe)
