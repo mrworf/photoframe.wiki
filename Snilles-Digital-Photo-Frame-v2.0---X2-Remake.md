@@ -6,4 +6,4 @@ I bought the "bare bone" screens from [Bangood](https://www.banggood.com/10_1-in
 
 Link to build pictures: https://photos.app.goo.gl/sEZogaZYty4fxGKG8
 
-PS: Yes, I kept the plastic cover on during the build and till the frames where delivered. :)
+PS: Yes, I kept the plastic foil cover on the front during the build and til the frames where delivered.
