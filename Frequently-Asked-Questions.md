@@ -1,5 +1,9 @@
 ## AKA "it doesn't work, how do I fix it?"
 
+### Force Update does nothing?
+
+Unfortunately, the current incarnation of updating does not provide ANY feedback to the user. Work is ongoing to fix it. Just know that once you've agreed, the frame IS doing the update in the background.
+
 ### Photoframe gives me an error about Photos Library API not being enabled
 
 This is usually caused by using an authorization which hasn't had the Photos Library API enabled. If you logon to your [Google Developer Console](https://console.developers.google.com/apis/dashboard) and select your project (probably `Photoframe`) in the top-left corner, you then proceed to `ENABLE APIS AND SERVICES` and locate Photos Library API and enable it. You may get some hints from the [How to create an authorization file](https://github.com/mrworf/photoframe/wiki/How-to-create-an-authorization-file) wiki page.
