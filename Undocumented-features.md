@@ -4,7 +4,9 @@ And yes, by writing this, I created an [oxymoron](https://www.merriam-webster.co
 
 ## Force update of software without web ui
 
-Create a file called `forceupdate.txt` on the `BOOT` partition (as seen when SD card is mounted in windows). This will force the latest versions of the frame to perform boot time updates. If performed, this file will be removed after doing do. Helpful if you have an issue which causes network ip to be unavailable to you
+Sometimes you end up in a scenario where the Web UI is inaccessible (don't know the IP or major crash bug). But fret not, instead of reinstalling, you can create a file called `forceupdate.txt` on the `BOOT` partition (as seen when SD card is mounted in windows). This will force the latest versions of the frame to perform boot time updates. If performed, this file will be removed after doing do. 
+
+Please note that this is _no_different_ from clicking the "Force Update" button within the Web UI
 
 ## Start SSH from web UI
 
