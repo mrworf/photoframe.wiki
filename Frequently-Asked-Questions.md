@@ -78,3 +78,32 @@ Make sure you're not using any AdBlock:er or privacy blocker which is too aggres
 Some antivirus software also install firewalls which mess with your web traffic.
 
 Most of the cases have been resolved by temporarily using another web browser or suspending the extensions which interfere. 
+
+### You want to setup multiple wifi access points (AKA setting up a frame to surprise your in-laws)
+
+Using the [release](https://github.com/mrworf/photoframe/releases) image, you need to change a couple files in order to have your Raspberry Pi know about multiple WIFI access points. We will not be using /boot/wifi-config.txt
+Begin by changing the content of `/etc/network/interfaces` to: 
+```text
+# interfaces(5) file used by ifup(8) and ifdown(8)
+
+# Please note that this file is written to be used with dhcpcd
+# For static IP, consult /etc/dhcpcd.conf and 'man dhcpcd.conf'
+
+# Include files from /etc/network/interfaces.d:
+source-directory /etc/network/interfaces.d
+```
+this is the [default configuration for Raspbian](https://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip-address/37921#37921). Now modify your `/etc/wpa_supplicant/wpa_supplicant.conf` file to have your access points: 
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+network={
+    ssid="YourWifi"
+    psk="YourPassword"
+}
+
+network={
+    ssid="YourInLawsWifi"
+    psk="TheirPassword"
+}
+``` 
+Now when you reboot, your device should be accessing your wifi correctly, and when your in-laws unwrap their gift, it should be online the moment they plug it in.
