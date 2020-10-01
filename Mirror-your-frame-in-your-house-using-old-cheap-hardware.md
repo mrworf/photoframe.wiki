@@ -45,14 +45,21 @@ sudo echo "/piusb.bin /mnt/usb_share vfat users,umask=000 0 2" >> /etc/fstab
 
 sudo reboot
 
+When the slave reboots connect the usb port to your computer and run
+
+sudo modprobe g_mass_storage file=/piusb.bin stall=0 ro=0
+
+Windows should see a volume, be asked to put and MBR and you would need to create a partition using diskmgmt.msc
+
+Once the partition is created, on the slave RPI run sync and the state of the volume will be frozen.
+
 Now you can upload a jpeg file using your computer via ssh and check if the file can be seen by your computer first then if yes check the file is also seen by the frame via USB.
 
 6) On the MASTER frame you need to create an ssh shared keys
 
 sudo -s
 
-ssh-keygen  ### PRESS ENTER/ENTER till you get your shell back
-
+ssh-keygen -f /root/.ssh/id_rsa -q -P ""  
 ssh-copy-id pi@$YOUR_SLAVE_IP_ADDRESS   ### then you will be prompted for the slave pi user creds
 
 Now try to ssh from the master to the slave, if all the above worked well you should not need to enter a password as ssh key sharing should now working for you.
