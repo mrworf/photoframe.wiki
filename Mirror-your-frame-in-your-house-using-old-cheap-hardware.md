@@ -39,7 +39,7 @@ Enough talk, lets get our hands dirty :-)
 sudo echo "dtoverlay=dwc2"  >> /boot/config.txt  
 sudo echo "dwc2" >> /etc/modules  
 sudo dd bs=1M if=/dev/zero of=/piusb.bin count=128   
-sudo mkdosfs /piusb.bin -F 32 –I  
+sudo mkdosfs /piusb.bin -F 32 -I  
 sudo mkdir /mnt/usb_share  
 sudo echo "/piusb.bin /mnt/usb_share vfat users,umask=000 0 2" >> /etc/fstab
 
