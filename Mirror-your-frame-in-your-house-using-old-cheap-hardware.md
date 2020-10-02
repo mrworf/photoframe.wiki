@@ -59,10 +59,10 @@ Now you can upload a jpeg file using your computer via ssh and check if the file
 
 sudo -s
 
-ssh-keygen -f /root/.ssh/id_rsa -q -P ""  
+ssh-keygen -f /root/.ssh/id_rsa -q -P ""<br>
 ssh-copy-id pi@$YOUR_SLAVE_IP_ADDRESS   ### then you will be prompted for the slave pi user creds
 
-Now try to ssh from the master to the slave, if all the above worked well you should not need to enter a password as ssh key sharing should now working for you.
+Now try to ssh from the master to the slave, if all the above worked well you should not need to enter a password as ssh key sharing should now be working for you.
 
 7) Test the push script
 
